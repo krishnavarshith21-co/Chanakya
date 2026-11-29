@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" width="400" height="220" fill="none">
+  <defs>
+    <linearGradient id="bg-siem" x1="0" y1="0" x2="400" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#071117"/>
+      <stop offset="100%" stop-color="#101E28"/>
+    </linearGradient>
+    <pattern id="grid-siem" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" stroke="#D5B372" stroke-opacity="0.06" stroke-width="0.75"/>
+    </pattern>
+  </defs>
+  <rect width="400" height="220" fill="url(#bg-siem)"/>
+  <rect width="400" height="220" fill="url(#grid-siem)"/>
+  <!-- SIEM Telemetry & Anomaly Correlation Console -->
+  <rect x="42" y="36" width="316" height="128" rx="6" fill="#0A1720" stroke="#304A59" stroke-width="1.4"/>
+  <!-- Telemetry Baseline + Anomaly Detection Spike -->
+  <line x1="56" y1="112" x2="344" y2="112" stroke="#1E3544" stroke-dasharray="3 3"/>
+  <polyline points="56,128 84,126 108,131 132,120 156,124 176,64 196,126 220,122 248,125 274,82 296,127 344,125" stroke="#D5B372" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Detected Spike Markers -->
+  <circle cx="176" cy="64" r="5" fill="#0B1922" stroke="#E06C75" stroke-width="1.8"/>
+  <circle cx="274" cy="82" r="5" fill="#0B1922" stroke="#2CC98F" stroke-width="1.8"/>
+  <!-- Correlation Nodes Along Top Bar -->
+  <rect x="56" y="48" width="76" height="16" rx="3" fill="#132633" stroke="#3B596B"/>
+  <text x="94" y="59" text-anchor="middle" fill="#8BA1B2" font-family="ui-monospace, monospace" font-size="7.5">INGEST: 1.2M EPS</text>
+  <rect x="252" y="48" width="92" height="16" rx="3" fill="#132633" stroke="#2CC98F" stroke-opacity="0.7"/>
+  <text x="298" y="59" text-anchor="middle" fill="#2CC98F" font-family="ui-monospace, monospace" font-size="7.5">SOAR VERIFIED</text>
+  <!-- Correlation Bar Matrix -->
+  <g fill="#2CC98F" fill-opacity="0.7">
+    <rect x="58" y="142" width="18" height="6" rx="1"/>
+    <rect x="82" y="142" width="28" height="6" rx="1"/>
+    <rect x="116" y="142" width="14" height="6" rx="1"/>
+    <rect x="136" y="142" width="36" height="6" rx="1"/>
+    <rect x="178" y="142" width="22" height="6" rx="1" fill="#E06C75"/>
+    <rect x="206" y="142" width="44" height="6" rx="1"/>
+    <rect x="256" y="142" width="32" height="6" rx="1"/>
+    <rect x="294" y="142" width="48" height="6" rx="1"/>
+  </g>
+  <line x1="34" y1="186" x2="366" y2="186" stroke="#28404F" stroke-width="1"/>
+  <text x="200" y="203" text-anchor="middle" fill="#D5B372" font-family="ui-monospace, monospace" font-size="9.5" letter-spacing="1.2">AI SIEM TELEMETRY · SOAR CORRELATION</text>
+</svg>

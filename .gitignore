@@ -39,3 +39,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Optional isolated preview/build outputs
+.next-*/
+
+# Local QA renders and recordings
+/artifacts/

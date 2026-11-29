@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" width="400" height="220" fill="none">
+  <defs>
+    <linearGradient id="bg-sw" x1="0" y1="0" x2="400" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#071117"/>
+      <stop offset="100%" stop-color="#101E28"/>
+    </linearGradient>
+    <pattern id="grid-sw" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" stroke="#D5B372" stroke-opacity="0.06" stroke-width="0.75"/>
+    </pattern>
+  </defs>
+  <rect width="400" height="220" fill="url(#bg-sw)"/>
+  <rect width="400" height="220" fill="url(#grid-sw)"/>
+  <!-- Isometric Multi-Layer Enterprise Software Architecture -->
+  <!-- Top API & RBAC Layer -->
+  <polygon points="200,36 308,68 200,100 92,68" fill="#132836" stroke="#D5B372" stroke-width="1.4"/>
+  <!-- Middle Distributed Domain Services Layer -->
+  <polygon points="200,68 308,100 200,132 92,100" fill="#0F202B" fill-opacity="0.92" stroke="#4D6E82" stroke-width="1.2"/>
+  <!-- Bottom Immutable Financial Ledger & Audit Store -->
+  <polygon points="200,100 308,132 200,164 92,132" fill="#0B1821" fill-opacity="0.95" stroke="#2CC98F" stroke-opacity="0.75" stroke-width="1.2"/>
+  <!-- Vertical Module Bus Connectors -->
+  <line x1="200" y1="68" x2="200" y2="132" stroke="#D5B372" stroke-opacity="0.6" stroke-width="1.4" stroke-dasharray="2 2"/>
+  <line x1="156" y1="84" x2="156" y2="148" stroke="#2CC98F" stroke-opacity="0.5" stroke-width="1.2"/>
+  <line x1="244" y1="84" x2="244" y2="148" stroke="#2CC98F" stroke-opacity="0.5" stroke-width="1.2"/>
+  <!-- Core Status Nodes -->
+  <circle cx="200" cy="68" r="4.5" fill="#D5B372"/>
+  <circle cx="156" cy="100" r="3.5" fill="#2CC98F"/>
+  <circle cx="244" cy="100" r="3.5" fill="#2CC98F"/>
+  <circle cx="200" cy="132" r="4.5" fill="#2CC98F"/>
+  <!-- Seat License Satellites -->
+  <rect x="44" y="60" width="32" height="20" rx="3" fill="#0F202A" stroke="#425C6C"/>
+  <rect x="44" y="96" width="32" height="20" rx="3" fill="#0F202A" stroke="#425C6C"/>
+  <rect x="324" y="60" width="32" height="20" rx="3" fill="#0F202A" stroke="#425C6C"/>
+  <rect x="324" y="96" width="32" height="20" rx="3" fill="#0F202A" stroke="#425C6C"/>
+  <line x1="76" y1="70" x2="102" y2="70" stroke="#D5B372" stroke-opacity="0.45"/>
+  <line x1="76" y1="106" x2="102" y2="102" stroke="#D5B372" stroke-opacity="0.45"/>
+  <line x1="300" y1="70" x2="324" y2="70" stroke="#D5B372" stroke-opacity="0.45"/>
+  <line x1="300" y1="102" x2="324" y2="106" stroke="#D5B372" stroke-opacity="0.45"/>
+  <line x1="34" y1="186" x2="366" y2="186" stroke="#28404F" stroke-width="1"/>
+  <text x="200" y="203" text-anchor="middle" fill="#D5B372" font-family="ui-monospace, monospace" font-size="9.5" letter-spacing="1.2">MULTI-MODULE ERP · RBAC &amp; AUDIT LEDGER</text>
+</svg>

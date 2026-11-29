@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" width="400" height="220" fill="none">
+  <defs>
+    <linearGradient id="bg-fw" x1="0" y1="0" x2="400" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#071117"/>
+      <stop offset="100%" stop-color="#0D1C26"/>
+    </linearGradient>
+    <pattern id="grid-fw" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" stroke="#D5B372" stroke-opacity="0.06" stroke-width="0.75"/>
+    </pattern>
+  </defs>
+  <rect width="400" height="220" fill="url(#bg-fw)"/>
+  <rect width="400" height="220" fill="url(#grid-fw)"/>
+  <!-- Inline Zero-Trust Packet Pipeline -->
+  <!-- Ingress Traffic Arrow -->
+  <line x1="34" y1="102" x2="108" y2="102" stroke="#D5B372" stroke-opacity="0.7" stroke-width="1.6" stroke-dasharray="4 3"/>
+  <circle cx="52" cy="102" r="3" fill="#D5B372"/>
+  <circle cx="80" cy="102" r="3" fill="#2CC98F"/>
+  <!-- Hardware Appliance Chassis -->
+  <rect x="108" y="42" width="184" height="120" rx="8" fill="#0B1922" stroke="#3B596B" stroke-width="1.4"/>
+  <!-- Security Shield + Cryptographic Enclave Hexagon -->
+  <path d="M200 58 L236 72 L236 104 C236 126 218 142 200 148 C182 142 164 126 164 104 L164 72 Z" fill="#112531" stroke="#D5B372" stroke-width="1.6"/>
+  <path d="M200 72 L222 81 L222 103 C222 118 211 129 200 134 C189 129 178 118 178 103 L178 81 Z" stroke="#2CC98F" stroke-opacity="0.7" stroke-width="1.2"/>
+  <!-- Inline Optical SFP+ Transceiver Arrays -->
+  <g fill="#0E212C" stroke="#4D6E82">
+    <rect x="120" y="64" width="26" height="18" rx="2"/>
+    <rect x="120" y="92" width="26" height="18" rx="2"/>
+    <rect x="120" y="120" width="26" height="18" rx="2"/>
+    <rect x="254" y="64" width="26" height="18" rx="2"/>
+    <rect x="254" y="92" width="26" height="18" rx="2"/>
+    <rect x="254" y="120" width="26" height="18" rx="2"/>
+  </g>
+  <circle cx="200" cy="102" r="6" fill="#2CC98F"/>
+  <circle cx="200" cy="102" r="11" stroke="#2CC98F" stroke-opacity="0.45" stroke-width="1"/>
+  <!-- Egress Verified Stream -->
+  <line x1="292" y1="102" x2="366" y2="102" stroke="#2CC98F" stroke-width="1.8"/>
+  <polygon points="366,102 357,97 357,107" fill="#2CC98F"/>
+  <!-- Denied Packet Deflection Vector -->
+  <path d="M164 114 L132 152" stroke="#E06C75" stroke-opacity="0.7" stroke-width="1.2" stroke-dasharray="3 2"/>
+  <circle cx="130" cy="154" r="3" fill="#E06C75"/>
+  <line x1="34" y1="186" x2="366" y2="186" stroke="#28404F" stroke-width="1"/>
+  <text x="200" y="203" text-anchor="middle" fill="#D5B372" font-family="ui-monospace, monospace" font-size="9.5" letter-spacing="1.2">100 GBPS IPS · HARDWARE HSM ENCLAVE</text>
+</svg>

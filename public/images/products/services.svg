@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" width="400" height="220" fill="none">
+  <defs>
+    <linearGradient id="bg-svc" x1="0" y1="0" x2="400" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#071117"/>
+      <stop offset="100%" stop-color="#101E28"/>
+    </linearGradient>
+    <pattern id="grid-svc" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" stroke="#D5B372" stroke-opacity="0.06" stroke-width="0.75"/>
+    </pattern>
+  </defs>
+  <rect width="400" height="220" fill="url(#bg-svc)"/>
+  <rect width="400" height="220" fill="url(#grid-svc)"/>
+  <!-- Multi-Region Kubernetes Control Plane Mesh -->
+  <circle cx="200" cy="102" r="56" stroke="#28404F" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <circle cx="200" cy="102" r="32" fill="#0F202A" stroke="#D5B372" stroke-width="1.5"/>
+  <!-- 3 Availability Cluster Satellites -->
+  <g stroke="#2CC98F" stroke-opacity="0.75" stroke-width="1.4">
+    <line x1="200" y1="70" x2="200" y2="42"/>
+    <line x1="172" y1="118" x2="132" y2="142"/>
+    <line x1="228" y1="118" x2="268" y2="142"/>
+  </g>
+  <rect x="166" y="28" width="68" height="22" rx="11" fill="#112430" stroke="#D5B372"/>
+  <rect x="82" y="136" width="76" height="22" rx="11" fill="#112430" stroke="#4D6E82"/>
+  <rect x="242" y="136" width="76" height="22" rx="11" fill="#112430" stroke="#4D6E82"/>
+  <text x="200" y="42" text-anchor="middle" fill="#D5B372" font-family="ui-monospace, monospace" font-size="8.5">CONTROL PLANE</text>
+  <text x="120" y="150" text-anchor="middle" fill="#8BA1B2" font-family="ui-monospace, monospace" font-size="8">REGION US-EAST</text>
+  <text x="280" y="150" text-anchor="middle" fill="#8BA1B2" font-family="ui-monospace, monospace" font-size="8">REGION EU-WEST</text>
+  <!-- Center 99.99% SLA Ring Gauge -->
+  <circle cx="200" cy="102" r="22" stroke="#2CC98F" stroke-width="2.5" stroke-dasharray="122 16" stroke-linecap="round"/>
+  <text x="200" y="105" text-anchor="middle" fill="#F4F0E8" font-family="ui-monospace, monospace" font-size="9.5" font-weight="600">99.99%</text>
+  <line x1="34" y1="186" x2="366" y2="186" stroke="#28404F" stroke-width="1"/>
+  <text x="200" y="203" text-anchor="middle" fill="#D5B372" font-family="ui-monospace, monospace" font-size="9.5" letter-spacing="1.2">24/7 SRE OPERATIONS · ZERO-DOWNTIME MESH</text>
+</svg>
