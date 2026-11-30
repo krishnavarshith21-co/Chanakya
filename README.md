@@ -55,8 +55,9 @@ npm run start
 
 | Variable | Required | Default | Description |
 | --- | --- | --- | --- |
-| `CHANAKYA_AUTH_SECRET` | Optional | Prototype fallback key | HMAC-SHA256 signing secret for HTTP-only session cookies (`chanakya_session_token`). Set a strong random secret in any shared deployment. |
+| `CHANAKYA_AUTH_SECRET` | Optional | Prototype fallback key | HMAC-SHA256 signing secret for HTTP-only session cookies (`chanakya_session_token`). Set a strong random secret in any shared deployment (and match it across Vercel and Render when proxying). |
 | `CHANAKYA_DISABLE_DEMO` | Optional | Unset (`false`) | Set to `true` to disable server-issued one-click demo sessions on `POST /api/auth/signin`. |
+| `RENDER_BACKEND_URL` | Optional | Unset | Set **only on Vercel** (e.g., `https://chanakya-e40s.onrender.com`) to proxy `/api/:path*` requests via Next.js `beforeFiles` rewrites while preserving same-origin session cookies. Skipped automatically on Render (`RENDER=true`). |
 
 ---
 

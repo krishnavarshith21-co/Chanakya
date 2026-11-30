@@ -1,4 +1,4 @@
-import { describe, it, expect } from 'vitest';
+import { describe, it, expect, afterEach } from 'vitest';
 import {
   signSessionToken,
   verifySessionToken,
@@ -6,6 +6,7 @@ import {
   hashPassword,
   isSecureCookieRequest,
 } from '@/lib/auth/session';
+import nextConfig from '../../next.config';
 
 describe('Server Auth Session Signing', () => {
   it('signs and verifies valid session tokens', async () => {
@@ -43,5 +44,50 @@ describe('Server Auth Session Signing', () => {
       headers: { 'x-forwarded-proto': 'https' },
     });
     expect(isSecureCookieRequest(proxiedHttps)).toBe(true);
+  });
+});
+
+describe('Vercel -> Render /api rewrite configuration', () => {
+  const prevBackend = process.env.RENDER_BACKEND_URL;
+  const prevRender = process.env.RENDER;
+  const prevExternal = process.env.RENDER_EXTERNAL_URL;
+
+  afterEach(() => {
+    if (prevBackend === undefined) delete process.env.RENDER_BACKEND_URL;
+    else process.env.RENDER_BACKEND_URL = prevBackend;
+    if (prevRender === undefined) delete process.env.RENDER;
+    else process.env.RENDER = prevRender;
+    if (prevExternal === undefined) delete process.env.RENDER_EXTERNAL_URL;
+    else process.env.RENDER_EXTERNAL_URL = prevExternal;
+  });
+
+  it('adds beforeFiles /api rewrite when RENDER_BACKEND_URL is a valid origin outside Render', async () => {
+    delete process.env.RENDER;
+    delete process.env.RENDER_EXTERNAL_URL;
+    process.env.RENDER_BACKEND_URL = 'https://chanakya-e40s.onrender.com/';
+
+    const rewrites = await nextConfig.rewrites?.();
+    expect(rewrites).toEqual({
+      beforeFiles: [
+        {
+          source: '/api/:path*',
+          destination: 'https://chanakya-e40s.onrender.com/api/:path*',
+        },
+      ],
+    });
+  });
+
+  it('skips rewrite on Render hosts, matching self-origin, or invalid URLs to prevent proxy loops', async () => {
+    process.env.RENDER_BACKEND_URL = 'https://chanakya-e40s.onrender.com';
+    process.env.RENDER = 'true';
+    expect(await nextConfig.rewrites?.()).toEqual([]);
+
+    delete process.env.RENDER;
+    process.env.RENDER_EXTERNAL_URL = 'https://chanakya-e40s.onrender.com';
+    expect(await nextConfig.rewrites?.()).toEqual([]);
+
+    delete process.env.RENDER_EXTERNAL_URL;
+    process.env.RENDER_BACKEND_URL = 'not-a-valid-url';
+    expect(await nextConfig.rewrites?.()).toEqual([]);
   });
 });
